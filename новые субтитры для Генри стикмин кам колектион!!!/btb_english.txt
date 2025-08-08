@@ -1,0 +1,11 @@
+howloseone=чё бля? Ты ебанутый, ты как это проебал?
+throwinback=Я думаю что проблема не во мне ...
+justbesafe=... давай просто закинем и поедем нахуй
+youever=бля ...
+wonderwhy=... нахуя они здесь банк поставили?
+well=хммм.
+moreofavault=ну типа тут безопасно и вся хуйня
+thatmakessense=ооо бля я понял!
+alarm=[АНАЛЬНАЯ СИРЕНА]
+freeze=[Outside] СТОЯть БЛЯ!
+dontmove=[Outside] НЕ ДВИГАЙСЯ СУКА!
